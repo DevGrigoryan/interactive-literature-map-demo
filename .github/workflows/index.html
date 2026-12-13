@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Literature Map</title>
+<meta name="description" content="Interactive world map of horror, mystery, thriller and detective novels and the places where their stories happen.">
+<meta name="application-name" content="Interactive Literature Map">
+<meta name="theme-color" content="#0f1a24">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-t="night">
+<div id="map"></div>
+<div id="lft"><h1 class="ttl" id="ttl" data-i="title"></h1><div id="acct"></div><div id="lg" class="card"></div></div>
+<div id="side"><div id="ctl">
+<div class="row"><div class="lang"><button class="btn" id="len" type="button"></button><button class="btn" id="lru" type="button"></button></div><button class="btn" id="th" type="button"></button></div>
+<button class="btn" id="rs" type="button" data-i="reset"></button>
+<div class="ddw"><button class="btn" id="gb" type="button" aria-haspopup="listbox" aria-expanded="false"><span id="gl"></span><span>▾</span></button><div id="gm" role="listbox"></div></div>
+<div class="sb"><input id="q" type="search" autocomplete="off" data-ip="ph" aria-label="Search"><div id="r"></div></div>
+</div><aside id="p" class="card"></aside></div>
+<div id="rec" class="card"></div><div id="md" role="presentation"></div><div id="toast"></div><div id="tip"></div><div id="err"></div>
+<noscript>Interactive Literature Map needs JavaScript.</noscript>
+<script src="assets/js/config.js"></script>
+<script src="data/seed_books.js"></script>
+<script src="data/seed_i18n.js"></script>
+<script src="data/curation.js"></script>
+<script src="data/user_books.js"></script>
+<script src="data/anchors.js"></script>
+<script src="data/wikidata_books.js"></script>
+<script src="data/world_books.js"></script>
+<script src="data/openlibrary_books.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
